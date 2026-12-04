@@ -13,7 +13,11 @@ export default function PageHeader({
   description?: string;
 }) {
   return (
-    <section className="border-b border-sand-beige bg-warm-ivory px-6 pb-16 pt-36 md:px-10 md:pb-20 md:pt-44">
+    <section className="relative border-b border-sand-beige bg-warm-ivory px-6 pb-16 pt-36 md:px-10 md:pb-20 md:pt-44">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-gold/50 to-transparent"
+      />
       <div className="mx-auto max-w-[1400px]">
         <Reveal>
           <Eyebrow>{eyebrow}</Eyebrow>

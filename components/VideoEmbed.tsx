@@ -3,7 +3,7 @@ import type { Video } from "@/data/videos";
 export default function VideoEmbed({ video }: { video: Video }) {
   return (
     <div className="flex flex-col gap-3">
-      <div className="aspect-video w-full overflow-hidden bg-sand-beige">
+      <div className="aspect-video w-full overflow-hidden bg-sand-beige shadow-[0_30px_60px_-32px_rgba(37,37,37,0.4)]">
         <iframe
           src={`https://www.youtube.com/embed/${video.youtubeId}`}
           title={video.title}

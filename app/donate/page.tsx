@@ -143,7 +143,7 @@ export default function DonatePage() {
           <Reveal
             delay={100}
             id="give-form"
-            className="scroll-mt-28 border border-sand-beige bg-pure-white p-8 md:p-10"
+            className="scroll-mt-28 border border-sand-beige bg-pure-white p-8 shadow-[0_30px_70px_-40px_rgba(37,37,37,0.25)] md:p-10"
           >
             <h2 className="font-display text-xl font-medium text-charcoal">
               후원 의사 남기기
@@ -201,7 +201,7 @@ export default function DonatePage() {
               <Reveal key={tile.amount} delay={i * 60}>
                 <a
                   href="#give-form"
-                  className="block h-full border border-sand-beige bg-warm-ivory px-6 py-8 text-center transition-colors hover:border-forest"
+                  className="block h-full border border-sand-beige bg-warm-ivory px-6 py-8 text-center shadow-[0_0_0_0_rgba(37,37,37,0)] transition-all duration-300 hover:border-forest hover:shadow-[0_30px_60px_-32px_rgba(37,37,37,0.3)]"
                 >
                   <span className="font-display text-2xl font-semibold text-forest">
                     {tile.amount}
@@ -262,9 +262,12 @@ export default function DonatePage() {
                 </p>
                 <a
                   href="#give-form"
-                  className="mt-8 inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+                  className="group mt-8 inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
                 >
-                  THIS MISSION에 참여하기 <span aria-hidden>→</span>
+                  THIS MISSION에 참여하기{" "}
+                  <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                    →
+                  </span>
                 </a>
               </Reveal>
             )}
@@ -289,9 +292,12 @@ export default function DonatePage() {
               </p>
               <Link
                 href="#give-form"
-                className="mt-8 inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+                className="group mt-8 inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
               >
-                BECOME A MONTHLY PARTNER <span aria-hidden>→</span>
+                BECOME A MONTHLY PARTNER{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
             </Reveal>
           </div>

@@ -63,7 +63,7 @@ export default function ArchivePage() {
               </Reveal>
               <Reveal
                 delay={80}
-                className="mt-8 grid gap-8 border border-sand-beige sm:grid-cols-[240px_1fr]"
+                className="group mt-8 grid gap-8 border border-sand-beige shadow-[0_30px_60px_-32px_rgba(37,37,37,0.25)] sm:grid-cols-[240px_1fr]"
               >
                 <Frame
                   src="/images/archive/guatemala-01.jpg"
@@ -84,7 +84,7 @@ export default function ArchivePage() {
               </Reveal>
               <Reveal
                 delay={100}
-                className="mt-6 grid gap-8 border border-sand-beige sm:grid-cols-[240px_1fr]"
+                className="group mt-6 grid gap-8 border border-sand-beige shadow-[0_30px_60px_-32px_rgba(37,37,37,0.25)] sm:grid-cols-[240px_1fr]"
               >
                 <Frame
                   src="/images/archive/guatemala-02.jpg"
@@ -138,7 +138,7 @@ export default function ArchivePage() {
                   <Reveal
                     key={`${edition.year}-${edition.issueLabel}`}
                     delay={i * 80}
-                    className="flex flex-col border border-sand-beige"
+                    className="group flex flex-col border border-sand-beige shadow-[0_24px_50px_-30px_rgba(37,37,37,0.25)]"
                   >
                     <Frame
                       src={edition.coverImage}
@@ -164,9 +164,12 @@ export default function ArchivePage() {
                         ) : (
                           <a
                             href={edition.downloadUrl.value}
-                            className="text-sm font-semibold text-forest hover:text-gold"
+                            className="group/link inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-gold"
                           >
-                            {edition.year} 활동 이야기 보기 →
+                            {edition.year} 활동 이야기 보기{" "}
+                            <span aria-hidden className="inline-block transition-transform duration-300 group-hover/link:translate-x-1">
+                              →
+                            </span>
                           </a>
                         )}
                       </div>

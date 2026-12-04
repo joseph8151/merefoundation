@@ -28,21 +28,30 @@ export default function ContactPage() {
         <Reveal className="mb-14 grid gap-3 sm:grid-cols-3">
           <a
             href={`tel:${orgInfo.phone.value.replace(/-/g, "")}`}
-            className="flex items-center justify-between gap-3 border border-forest bg-forest px-5 py-4 text-sm font-semibold text-pure-white transition-colors hover:bg-forest-dark"
+            className="group flex items-center justify-between gap-3 border border-forest bg-forest px-5 py-4 text-sm font-semibold text-pure-white transition-colors hover:bg-forest-dark"
           >
-            전화하기 <span aria-hidden>→</span>
+            전화하기{" "}
+            <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
           </a>
           <a
             href={`mailto:${orgInfo.email.value}`}
-            className="flex items-center justify-between gap-3 border border-forest px-5 py-4 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-pure-white"
+            className="group flex items-center justify-between gap-3 border border-forest px-5 py-4 text-sm font-semibold text-forest transition-colors hover:bg-forest hover:text-pure-white"
           >
-            이메일 보내기 <span aria-hidden>→</span>
+            이메일 보내기{" "}
+            <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
           </a>
           <Link
             href="/donate"
-            className="flex items-center justify-between gap-3 border border-sand-beige px-5 py-4 text-sm font-semibold text-charcoal transition-colors hover:border-forest hover:text-forest"
+            className="group flex items-center justify-between gap-3 border border-sand-beige px-5 py-4 text-sm font-semibold text-charcoal transition-colors hover:border-forest hover:text-forest"
           >
-            후원하기 <span aria-hidden>→</span>
+            후원하기{" "}
+            <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
           </Link>
         </Reveal>
 
@@ -84,7 +93,10 @@ export default function ContactPage() {
             </div>
           </Reveal>
 
-          <Reveal delay={100} className="border border-sand-beige bg-pure-white p-8 md:p-10">
+          <Reveal
+            delay={100}
+            className="border border-sand-beige bg-pure-white p-8 shadow-[0_30px_70px_-40px_rgba(37,37,37,0.25)] md:p-10"
+          >
             <ContactForm />
           </Reveal>
         </div>

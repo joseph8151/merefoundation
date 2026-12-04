@@ -83,9 +83,12 @@ export default function WhatWeDoPage() {
           </p>
           <Link
             href="/contact"
-            className="inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+            className="group inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
           >
-            파트너십 문의 <span aria-hidden>→</span>
+            파트너십 문의{" "}
+            <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+              →
+            </span>
           </Link>
         </div>
       </div>

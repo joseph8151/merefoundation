@@ -123,7 +123,7 @@ export default async function StoryDetailPage({
                 key={photo.src}
                 src={photo.src}
                 alt={photo.alt}
-                className="aspect-[4/3] w-full"
+                className="aspect-[4/3] w-full shadow-[0_24px_50px_-30px_rgba(37,37,37,0.3)]"
               />
             ))}
           </Reveal>

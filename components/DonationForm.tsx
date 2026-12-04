@@ -96,9 +96,12 @@ export default function DonationForm() {
         </p>
         <a
           href={mailtoHref}
-          className="mt-6 inline-flex items-center justify-center gap-2 bg-forest px-6 py-4 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+          className="group mt-6 inline-flex items-center justify-center gap-2 bg-forest px-6 py-4 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
         >
-          이메일 앱에서 보내기 <span aria-hidden>→</span>
+          이메일 앱에서 보내기{" "}
+          <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+            →
+          </span>
         </a>
         <p className="mt-4 text-xs leading-relaxed text-charcoal/45">
           이메일 앱이 자동으로 열리지 않으면 {orgInfo.email.value} 로 직접
@@ -288,9 +291,12 @@ export default function DonationForm() {
 
       <button
         type="submit"
-        className="mt-2 inline-flex items-center justify-center gap-2 bg-forest px-6 py-4 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+        className="group mt-2 inline-flex items-center justify-center gap-2 bg-forest px-6 py-4 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
       >
-        후원 의사 남기기 <span aria-hidden>→</span>
+        후원 의사 남기기{" "}
+        <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+          →
+        </span>
       </button>
       <p className="text-xs leading-relaxed text-charcoal/45">
         ※ 현재는 결제 시스템 연동 전 단계로, 실제 결제가 진행되지 않습니다.

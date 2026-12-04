@@ -59,7 +59,7 @@ export default async function NewsDetailPage({
           <Frame
             src={item.image}
             alt={item.imageAlt}
-            className="mt-10 aspect-[16/9] w-full"
+            className="mt-10 aspect-[16/9] w-full shadow-[0_30px_70px_-40px_rgba(37,37,37,0.35)]"
           />
         )}
       </Reveal>
@@ -77,7 +77,7 @@ export default async function NewsDetailPage({
               key={photo.src}
               src={photo.src}
               alt={photo.alt}
-              className="aspect-[4/3] w-full"
+              className="aspect-[4/3] w-full shadow-[0_24px_50px_-30px_rgba(37,37,37,0.3)]"
             />
           ))}
         </Reveal>

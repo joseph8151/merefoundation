@@ -121,21 +121,30 @@ export default function TogetherPage() {
             <Reveal delay={80} className="mt-8 flex flex-wrap gap-4">
               <Link
                 href="/contact?type=support"
-                className="inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+                className="group inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
               >
-                지원 문의하기 <span aria-hidden>→</span>
+                지원 문의하기{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
               <Link
                 href="/contact?type=referral"
-                className="inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
+                className="group inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
               >
-                도움이 필요한 이웃 추천하기 <span aria-hidden>→</span>
+                도움이 필요한 이웃 추천하기{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
               <Link
                 href="/contact?type=institution"
-                className="inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
+                className="group inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
               >
-                기관 지원 문의 <span aria-hidden>→</span>
+                기관 지원 문의{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
             </Reveal>
           </section>
@@ -175,15 +184,21 @@ export default function TogetherPage() {
             <Reveal delay={100} className="mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact?type=prayer"
-                className="inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+                className="group inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
               >
-                기도제목 보기 <span aria-hidden>→</span>
+                기도제목 보기{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
               <Link
                 href="/contact?type=prayer"
-                className="inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
+                className="group inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
               >
-                기도로 함께하기 <span aria-hidden>→</span>
+                기도로 함께하기{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
             </Reveal>
           </section>
@@ -226,16 +241,22 @@ export default function TogetherPage() {
                 <div className="mt-10 flex flex-wrap gap-4">
                   <Link
                     href="/contact"
-                    className="inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+                    className="group inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
                   >
-                    {audience.id === "individual" ? "참여 문의" : "파트너십 문의"} <span aria-hidden>→</span>
+                    {audience.id === "individual" ? "참여 문의" : "파트너십 문의"}{" "}
+                    <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                      →
+                    </span>
                   </Link>
                   {audience.id === "individual" ? (
                     <Link
                       href="/donate"
-                      className="inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
+                      className="group inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
                     >
-                      후원 참여 <span aria-hidden>→</span>
+                      후원 참여{" "}
+                      <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                        →
+                      </span>
                     </Link>
                   ) : null}
                 </div>
@@ -273,9 +294,12 @@ export default function TogetherPage() {
             <Reveal delay={140} className="mt-10">
               <Link
                 href="/contact?type=church"
-                className="inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+                className="group inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
               >
-                우리 교회와 함께하기 <span aria-hidden>→</span>
+                우리 교회와 함께하기{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
             </Reveal>
           </section>
@@ -326,21 +350,30 @@ export default function TogetherPage() {
             <Reveal delay={140} className="mt-10 flex flex-wrap gap-4">
               <Link
                 href="/contact?type=church"
-                className="inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
+                className="group inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
               >
-                교회 협력 문의
+                교회 협력 문의{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
               <Link
                 href="/contact?type=csr"
-                className="inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
+                className="group inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
               >
-                기업 CSR 문의
+                기업 CSR 문의{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
               <Link
                 href="/contact?type=institution"
-                className="inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
+                className="group inline-flex items-center gap-2 border border-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-forest hover:bg-forest hover:text-pure-white"
               >
-                기관 Partnership 문의
+                기관 Partnership 문의{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
             </Reveal>
           </section>
@@ -404,9 +437,12 @@ export default function TogetherPage() {
             <Reveal delay={120} className="mt-10">
               <Link
                 href="/contact?type=csr"
-                className="inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
+                className="group inline-flex items-center gap-2 bg-forest px-6 py-3.5 text-sm font-semibold tracking-wide text-pure-white hover:bg-forest-dark"
               >
-                CSR Partnership 문의 <span aria-hidden>→</span>
+                CSR Partnership 문의{" "}
+                <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                  →
+                </span>
               </Link>
             </Reveal>
           </section>
@@ -428,12 +464,14 @@ export default function TogetherPage() {
               delay={80}
               className="mt-10 grid gap-10 border-t border-sand-beige pt-10 md:grid-cols-[1fr_1.2fr] md:gap-16"
             >
-              <Frame
-                src="/images/archive/well-international-01.jpg"
-                alt="WELL International 사무실에 전시된 세계 선교 활동 지도"
-                className="aspect-[4/3] w-full"
-                pendingArt={pendingArtFor("partnership")}
-              />
+              <div className="group">
+                <Frame
+                  src="/images/archive/well-international-01.jpg"
+                  alt="WELL International 사무실에 전시된 세계 선교 활동 지도"
+                  className="aspect-[4/3] w-full shadow-[0_30px_60px_-32px_rgba(37,37,37,0.4)]"
+                  pendingArt={pendingArtFor("partnership")}
+                />
+              </div>
               <div className="flex flex-col gap-5">
                 <p className="eyebrow text-xs text-gold">협력기관 · PARTNER ORGANIZATION</p>
                 <h3 className="font-display text-xl font-medium text-charcoal">

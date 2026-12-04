@@ -610,8 +610,8 @@ export default function AboutPage() {
                 <h2 className="font-display text-2xl font-medium text-charcoal md:text-3xl">
                   오시는 길
                 </h2>
-                <div className="mt-8 grid gap-8 md:grid-cols-[1fr_1fr]">
-                  <div className="aspect-[4/3] w-full overflow-hidden border border-sand-beige bg-sand-beige">
+                <div className="mt-8 grid gap-8 md:grid-cols-2">
+                  <div className="aspect-[4/3] w-full overflow-hidden border border-sand-beige bg-sand-beige shadow-[0_30px_60px_-32px_rgba(37,37,37,0.3)]">
                     <iframe
                       title={`${orgInfo.nameKo} 위치 지도`}
                       src={`https://maps.google.com/maps?q=${encodeURIComponent(
@@ -637,9 +637,12 @@ export default function AboutPage() {
                       )}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="mt-2 inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-forest underline decoration-gold/50 underline-offset-4 hover:text-gold"
+                      className="group mt-2 inline-flex w-fit items-center gap-1.5 text-sm font-semibold text-forest underline decoration-gold/50 underline-offset-4 hover:text-gold"
                     >
-                      지도 앱에서 크게 보기 →
+                      지도 앱에서 크게 보기{" "}
+                      <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                        →
+                      </span>
                     </a>
                   </div>
                 </div>

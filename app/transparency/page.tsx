@@ -42,9 +42,12 @@ export default function TransparencyPage() {
                   {item.isReady && item.fileUrl ? (
                     <a
                       href={item.fileUrl}
-                      className="text-sm font-semibold text-forest hover:text-gold"
+                      className="group inline-flex items-center gap-2 text-sm font-semibold text-forest hover:text-gold"
                     >
-                      자료 보기 →
+                      자료 보기{" "}
+                      <span aria-hidden className="inline-block transition-transform duration-300 group-hover:translate-x-1">
+                        →
+                      </span>
                     </a>
                   ) : (
                     <PlaceholderBadge />
